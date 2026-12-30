@@ -1,0 +1,33 @@
+{
+  "name": "swan-web",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 8080",
+    "test:unit": "node --test tests/unit/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/mukta": "^6.0.0",
+    "@mdi/js": "^7.4.47",
+    "axios": "^1.23.0",
+    "nepali-date-converter": "^3.4.2",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5",
+    "vuetify": "^3.13.8",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-vuetify": "^2.1.3"
+  }
+}
